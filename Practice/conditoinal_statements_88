@@ -1,0 +1,10 @@
+# input from the user
+num = input("Enter a number: ")
+# the input is a string (str) so cast it to an integer (int)
+num = int(num)
+if num < 0:
+    print("Given number is smaller than 0 ...")
+elif num >= 0 and num <= 10:
+    print("Given number is within tha range [0,10]")
+else:
+    print("Given number is greater than 10 ... ")
